@@ -14,14 +14,14 @@ Lo que se valora en la gestión ágil son la anticipación y la adaptación.
 # Gestión de proyectos predictiva:
 Disciplina de gestión formal la cual se basa en: la planificación, ejecución y seguimiento mediante procesos sistemáticos y repetibles.
  **Objetivos para que una gestión de proyectos sea exitosa:**
-o Ejecutarse en el tiempo planificado.
-o Nunca debe sobrepasar el presupuesto estimado.
-o Debe satisfacer las necesidades del cliente
+* **Ejecutarse en el tiempo planificado.
+* **Nunca debe sobrepasar el presupuesto estimado.
+* **Debe satisfacer las necesidades del cliente
    ▪ Realiza las funcionalidades que pueda necesitar.
    ▪ Ha de realizarlas correctamente y sin errores.
 Uno de cada tres proyectos termina en éxito
 **Características de la gestión de proyectos predictiva:**
-o El producto ha de obtenerse en el tiempo previsto y el coste estimado
-o Se debe tener el cronograma, presupuesto y los recursos.
-o Dividir el desarrollo en fases “ciclo de vida”, con una secuencia de tipo: concepto,
+* **El producto ha de obtenerse en el tiempo previsto y el coste estimado
+* **Se debe tener el cronograma, presupuesto y los recursos.
+* **Dividir el desarrollo en fases “ciclo de vida”, con una secuencia de tipo: concepto,
 requisitos, diseño, planificación, desarrollo, cierre.
