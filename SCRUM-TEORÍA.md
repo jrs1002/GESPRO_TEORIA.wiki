@@ -25,3 +25,13 @@ Uno de cada tres proyectos termina en éxito
 * **Se debe tener el cronograma, presupuesto y los recursos.
 * **Dividir el desarrollo en fases “ciclo de vida”, con una secuencia de tipo: concepto,
 requisitos, diseño, planificación, desarrollo, cierre.
+
+#Crisis de Software:
+Se denomina crisis de software al conjunto de problemas que experimenta este en su creación surgidos por la mínima eficacia que emplean la mayoría de las empresas en un proceso tan importante.
+Las causas de la crisis del software son:
+ *No tener un personal suficientemente cualificado debido a una pobre presencia de procesos organizativos durante el 
+ desarrollo.
+ *El software no tiene un carácter físico, sino abstracto, lo cual lo lleva a ser un proceso complejo.
+ *Normalmente no resulta exitoso en el primer intento ya que los desarrolladores desconocen en profundidad los requisitos 
+ del cliente.
+ *Es difícil diseñar requisitos ya que su calidad se mide en función de su funcionamiento.
