@@ -8,5 +8,5 @@ Los procesos deben ser una ayuda y un soporte para guiar el trabajo. Debe adapta
 Los documentos no pueden sustituir a la riqueza que se generación con la comunicación directa entre las personas e interactuando con los prototipos.
 * **Se valora más la colaboración con el cliente que la negociación contractual**.
 En el desarrollo ágil el cliente es un miembro más del equipo, que se integra y colabora con el grupo de trabajo. Los modelos de contrato por obra no encajan.
-* **Se valora más la respuesta al cambio que el seguimiento de un plan**.
+* **Se valora más la respuesta al cambio que el seguimiento de un plan específico**.
 Lo que se valora en la gestión ágil son la anticipación y la adaptación.
