@@ -1,1 +1,2 @@
-Welcome to the GESPRO_TEORIA wiki!
+Bienvenidos a la Wiki del libro Scrum Manager
+
