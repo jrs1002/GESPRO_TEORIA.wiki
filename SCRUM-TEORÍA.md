@@ -1,1 +1,11 @@
 Welcome to the GESPRO_TEORIA wiki!
+
+Manifiesto Ágil: son 4 principios sobre los que se basan los métodos para desarrollar software y ayudar a que otros lo hagan.
+• Se valora más a las personas y su interacción que a los procesos y las herramientas
+o Los procesos deben ser una ayuda y un soporte para guiar el trabajo. Debe adaptarse a la organización, equipos, y a las personas; y no al revés
+• Se valora más el software que funciona que la documentación exhaustiva.
+o Los documentos no pueden sustituir a la riqueza que se generación con la comunicación directa entre las personas e interactuando con los prototipos.
+• Se valora más la colaboración con el cliente que la negociación contractual.
+o En el desarrollo ágil el cliente es un miembro más del equipo, que se integra y colabora con el grupo de trabajo. Los modelos de contrato por obra no encajan.
+• Se valora más la respuesta al cambio que el seguimiento de un plan.
+o Lo que se valora en la gestión ágil son la anticipación y la adaptación.
