@@ -1,6 +1,9 @@
 # Resumen
 #### Introducción
-**Crisis de Software:**
+
+# Glosario de términos
+
+#### Crisis de Software:
 Se denomina crisis de software al conjunto de problemas que experimenta este en su creación surgidos por la mínima eficacia que emplean la mayoría de las empresas en un proceso tan importante.
 
 Las causas de la crisis del software son:
@@ -10,11 +13,6 @@ Las causas de la crisis del software son:
  * Normalmente no resulta exitoso en el primer intento ya que los desarrolladores desconocen en profundidad los requisitos 
  del cliente.
  * Es difícil diseñar requisitos ya que su calidad se mide en función de su funcionamiento.
-**Características de la gestión de proyectos predictiva:**
-* El producto ha de obtenerse en el tiempo previsto y el coste estimado
-* Se debe tener el cronograma, presupuesto y los recursos.
-* Dividir el desarrollo en fases “ciclo de vida”, con una secuencia de tipo: concepto,
-requisitos, diseño, planificación, desarrollo, cierre.
 
 
 #### Gestión de proyectos predictiva:
@@ -36,7 +34,16 @@ En el desarrollo ágil el cliente es un miembro más del equipo, que se integra 
 * **Se valora más la respuesta al cambio que el seguimiento de un plan específico**.
 Lo que se valora en la gestión ágil son la anticipación y la adaptación.
 
-# Glosario de términos
+#### SWEBOK
+Proyecto más consensuado hasta la fecha, en el que se definen las áreas de conocimiento que comprenderían una ingeniería del software. Se crea por la IEEE Computer Society.
+
+#### Ingeniería de software
+Término acuñado en la conferencia de la NATO en 1968 que la define como la aplicación de un enfoque sistemático, disciplinado y cuantificable al desarrollo, operación y mantenimiento del software.
+
+#### Producción basada en procesos
+La calidad del resultado depende básicamente de la calidad de los procesos empleados en su producción.
+Se desarrollan modelos de procesos para que las empresas puedan alcanzar los cuatro beneficios clave de la producción basada en procesos.
 
 # Diagrama
 
+# Cuestiones
