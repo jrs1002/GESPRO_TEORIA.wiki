@@ -1,5 +1,12 @@
 # Resumen
 #### Introducción
+La crisis del software viene dada ya que es una actividad compleja que se ha desarrollado y evolucionado rápidamente, debido a la aparición de nuevos componentes que aumentaban las capacidades de procesamiento. Esto dió lugar en el 1968, en la organización NATO, a acuñar el término de "crisis de software" debido a que surgían problemas en el desarrollo de este, como solución, nace la ingeniería del software, cuyo fin es describir el conjunto de conocimientos que existían en aquel estado inicial. 
+Los esfuerzos dieron lugar a desarrollar ciertas áreas de conocimiento como estratégicas para hacer frente a la crisis del software. Estos elementos eran la ya mencionada ingeniería del software, la gestión de proyectos predictiva y la producción basada en procesos. La gestión de proyectos predictiva consistía en una disciplina de gestión basada en la planificación, ejecución y seguimiento a través de procesos sistemáticos y repetibles. La producción basada en procesos se basa en cuatro conceptos clave, la repetibilidad de resultados, la escalabilidad, la mejora continua y un know-how propio.
+
+#### Manifiesto ágil
+
+La agilidad fue la antítesis a la solución, ya que es la alternativa a las metodologías formales. Los principios del manifiesto ágil son, valorar más a los individuos y su interacción por encima de procesos y herramientas, el software que funciona está por encima de la documentación, la colaboración con el cliente está por encima de la negociación y la respuesta al cambio por encima del seguimiento al plan. 
+
 
 # Glosario de términos
 
