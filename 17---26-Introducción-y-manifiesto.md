@@ -49,7 +49,14 @@ Se desarrollan modelos de procesos para que las empresas puedan alcanzar los cua
 # Cuestiones
 #### ¿Qué factores han acelerado la industria hardware en la actualidad?
 Son 4 factores:
- * Incremento constante de la capacidas de operación.
- * Miniaturización
- * Reducción de cosres para la producción de hardware.
+ * Incremento constante de la capacidad de operación.
+ * Miniaturización (reducir el tamaño de los componentes electrónicos
+ * Reducción de costes para la producción de hardware.
  * El avance de las comunicaciones entre sistemas.
+#### ¿Cuáles son las 3 áreas estratégicas desarrolladas para hacer frente a la crisis del software?
+ * Ingeniería del software.
+ * Gestión predictiva de proyectos.
+ * Producción basada en procesos.
+#### ¿Por qué la agilidad es considerada la antítesis de los modelos basados en procesos?
+Para explicar el término de agilidad se parte del hecho de que el conocimiento se encuentra en continua evolución, esto hace de los modelos basado en procesos tan solo la tesis que inicia el conocimiento, el cuál está incompleto.
+Bien es cierto que aunque en su época podría haberse considerado como solución, actualmente el conocimiento se encuentra en evolución y no tardarán en quedar obsoletos.
