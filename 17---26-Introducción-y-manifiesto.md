@@ -64,6 +64,8 @@ Para explicar el término de agilidad se parte del hecho de que el conocimiento 
 Bien es cierto que aunque en su época podría haberse considerado como solución, actualmente el conocimiento se encuentra en evolución y no tardarán en quedar obsoletos.
 #### ¿Qué es una empresa?
 Una empresa es un sistema de múltiples componentes y facetas y las acciones y estrategias en cualquier área tienen implicaciones y necesitan respuestas y alineación con el resto.
+#### Diferencias entre procesos que ayudan a las personas y procesos que son usados como ayuda
+En el primer caso el proceso es el protagonista, el que sabe cómo hacer el trabajo y la persona se integra en el sistema como instrumento. En el segundo el artífice es la persona y el proceso una ayuda, una herramienta que simplifica aspectos rutinarios para que pueda lograr más eficiencia.
 #### ¿Qué se deberá tener en cuenta antes de implantar un modelo ágil?
  * Se deberá realizar un análisis del perfil de producción y de la identidad de la empresa.
  * Se deberá diseñar una estrategia de implantación, tomando el criterio de flexibilidad de Scrum Management.
