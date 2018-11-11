@@ -12,6 +12,7 @@
 
 **Modelo Scrum:** Proceso formal para la gestión del desarrollo de software basado en el principio ágil de desarrollo iterativo, presentado por Jeff Sutherland en 1996. Es proceso establece una reunión al inicio de cada sprint para determinar el trabajo que se va a realizar y otra al final para evaluar el resultado.
 
+
 # Diagrama
 
 # Cuestiones
