@@ -47,3 +47,9 @@ Se desarrollan modelos de procesos para que las empresas puedan alcanzar los cua
 # Diagrama
 
 # Cuestiones
+#### ¿Qué factores han acelerado la industria hardware en la actualidad?
+Son 4 factores:
+	* Incremento constante de la capacidas de operación.
+	* Miniaturización
+	* Reducción de cosres para la producción de hardware.
+	* El avance de las comunicaciones entre sistemas.
