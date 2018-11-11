@@ -47,6 +47,8 @@ Se desarrollan modelos de procesos para que las empresas puedan alcanzar los cua
 # Diagrama
 
 # Cuestiones
+#### ¿Qué es SCRUM Manager?
+Scrum Manager es un modelo general de gestión de entornos de producción basados en rutinas, esto es, entornos en los que es más relevante el conocimiento tácito de las personas, que el explícito contenido en los procesos y la tecnología.
 #### ¿Qué factores han acelerado la industria hardware en la actualidad?
 Son 4 factores:
  * Incremento constante de la capacidad de operación.
@@ -60,3 +62,8 @@ Son 4 factores:
 #### ¿Por qué la agilidad es considerada la antítesis de los modelos basados en procesos?
 Para explicar el término de agilidad se parte del hecho de que el conocimiento se encuentra en continua evolución, esto hace de los modelos basado en procesos tan solo la tesis que inicia el conocimiento, el cuál está incompleto.
 Bien es cierto que aunque en su época podría haberse considerado como solución, actualmente el conocimiento se encuentra en evolución y no tardarán en quedar obsoletos.
+#### ¿Qué es una empresa?
+Una empresa es un sistema de múltiples componentes y facetas y las acciones y estrategias en cualquier área tienen implicaciones y necesitan respuestas y alineación con el resto.
+#### ¿Qué se deberá tener en cuenta antes de implantar un modelo ágil?
+ * Se deberá realizar un análisis del perfil de producción y de la identidad de la empresa.
+ * Se deberá diseñar una estrategia de implantación, tomando el criterio de flexibilidad de Scrum Management.
