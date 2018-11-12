@@ -23,5 +23,6 @@ El ciclo de desarrollo se basa en 5 fases, concepto, especulación, revisión y 
 
 
 # Diagrama
-
+https://github.com/jrs1002/GESPRO_TEORIA/blob/master/ElNuevoEscenario.png
+https://github.com/jrs1002/GESPRO_TEORIA/blob/master/Gesti%C3%B3nDeProyectos%C3%81gil.png
 # Cuestiones
