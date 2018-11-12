@@ -52,6 +52,7 @@ La calidad del resultado depende básicamente de la calidad de los procesos empl
 Se desarrollan modelos de procesos para que las empresas puedan alcanzar los cuatro beneficios clave de la producción basada en procesos.
 
 # Diagrama
+![digrama 1 - 16](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/gesproDiagramaTeoria%201-16.png)
 
 # Cuestiones
 #### ¿Qué es SCRUM Manager?
