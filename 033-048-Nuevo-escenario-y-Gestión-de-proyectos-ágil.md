@@ -28,9 +28,9 @@ El ciclo de desarrollo se basa en 5 fases, concepto, especulación, revisión y 
 
 # Cuestiones
 ### 1. ¿Qué es el modelo en cascada?
-Es un modelo de proyectos que tiene su origen en los años 80 en el cual el proyecto se divide en fases, cada una de las cuales se realiza de forma secuencial.
-Sigue una serie de pasos de forma rígida y ordenada como son: definir el producto, diseñar, construir sus partes, integración y pruebas.
-Se caracteriza principalmente por ser que el proyecto tiene un ciclo de vida secuencial, se divide y especializa el trabajo.
+Es un modelo de proyectos surgió en los años 80 y se caracteriza por seguir una serie de pasos de forma rígida y ordenada como son: definir el producto, diseñar, construir sus partes, integración y pruebas.
+El proyecto se divide en fases, cada una de las cuales se realiza de forma secuencial.
+Además, el trabajo se divide y especializa entre los integrantes del grupo.
 
 ### 2. ¿Qué nuevo modelo de gestión de proyectos surgió?
 La gestión ágil que cambia por completo el enfoque del proyecto, centrándose en estudiar a través del marketing al cliente para así ajustarse a lo que necesita el cliente.
@@ -75,4 +75,4 @@ e. Cierre
 
 
 ### 9. ¿Cuál es el origen de la gestión ágil?
-Tiene su origen en los años 80 con las técnicas que adoptaron algunas empresas con el objetivo de ser más eficientes y tener más beneficios económicos cambiando el enfoque que tenían sobre el producto y adaptándose al cliente.
+Tiene su origen en los años 80 con las técnicas que adoptaron algunas empresas con el objetivo de ser más eficientes y tener más beneficios económicos cambiando el enfoque que tenían sobre el producto y adaptándose al cliente. Algunas de estas empresas son: HP,Honda,Canon..
