@@ -25,4 +25,54 @@ El ciclo de desarrollo se basa en 5 fases, concepto, especulación, revisión y 
 # Diagrama
 ![](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/ElNuevoEscenario.png)
 ![](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/Gesti%C3%B3nDeProyectos%C3%81gil.png)
+
 # Cuestiones
+### 1. ¿Qué es el modelo en cascada?
+Es un modelo de proyectos que tiene su origen en los años 80 en el cual el proyecto se divide en fases, cada una de las cuales se realiza de forma secuencial.
+Sigue una serie de pasos de forma rígida y ordenada como son: definir el producto, diseñar, construir sus partes, integración y pruebas.
+Se caracteriza principalmente por ser que el proyecto tiene un ciclo de vida secuencial, se divide y especializa el trabajo.
+
+### 2. ¿Qué nuevo modelo de gestión de proyectos surgió?
+La gestión ágil que cambia por completo el enfoque del proyecto, centrándose en estudiar a través del marketing al cliente para así ajustarse a lo que necesita el cliente.
+Trata de crear nuevos productos en el mínimo tiempo posible y esto lo consigue con un equipo que trabaja conjuntamente desde que comienza el proyecto hasta el final del mismo y no previendo el lanzamiento del nuevo producto sino en adaptarse a lo largo de la construcción.
+
+### 3. ¿Cuáles son las principales diferencias entre el modelo tradicional y el modelo ágil?
+
+| DESARROLLO TRADICIONAL | DESARROLLO ÁGIL|
+| ----- | ---- |
+| Especialización   | Equipo multidisciplinar |
+| Fases    | Solapamiento |
+| Requisitos detallados    | Visión del producto |
+| Seguimiento del plan    | Adaptación a los cambios |
+### 4. ¿Cuáles son las características del campo SCRUM?
+ * Incertidumbre: no se ofrece un plan rígido a seguir y se da al equipo un margen de flexibilidad sobre el que trabajar.
+ * Autoorganización: no hay roles de gestión ni asignación de tareas sino que crean su propia organización en función del conocimiento que necesitan.
+ * Difusión y transferencia del conocimiento: los equipos son multidisciplinarios con miembros que están aportando y aprendiendo continuamente.
+ * Control sutil: el equipo dispone de flexibilidad para realizar el proyecto siempre y cuando el proyecto consiga sus objetivos.
+
+### 5. ¿Cómo se reduce el tiempo de salida al mercado del producto?
+A través de solapamiento de las fases del desarrollo y entrega temprana de primeras partes del producto que son las que el cliente requiere con mayor rapidez.
+
+### 6. ¿Cuáles son las características de la gestión ágil?
+ * La capacidad de respuesta al cambio sobre el seguimiento de un plan.
+ * Los productos que funcionan frente a especificaciones y documentaciones innecesarias.
+ * La colaboración con el cliente frente a la negociación contractual.
+ * A las personas y su interacción por encima de los procesos y las herramientas.
+
+### 7. ¿Cuáles son las fases del proceso ágil?
+a. Concepto
+b. Especulación
+c. Exploración
+d. Revisión
+e. Cierre
+
+### 8. ¿Da una breve explicación de las fases del proyecto ágil?
+ * Concepto: fase en la que se crea la visión del producto y se asigna el proyecto a un equipo.
+ * Especulación: fase en la que se determinan las limitaciones del entorno como son los costes y agendas, después de lo cual se cierra la primera aproximación del proyecto.
+ * Exploración: se desarrolla un incremento del producto como son las funcionalidades que hemos extraído de la fase anterior.
+ * Revisión: fase en la que se revisa lo construido hasta ese momento y se hacen pruebas de lo que hace el producto y lo que debería hacer según el objetivo planeado inicialmente.
+ * Cierre: esta fase no implica cierre del proyecto, ya que seguramente este necesite de nuevas versiones y modificaciones para lograr la máxima aproximación a lo que desea el cliente.
+
+
+### 9. ¿Cuál es el origen de la gestión ágil?
+Tiene su origen en los años 80 con las técnicas que adoptaron algunas empresas con el objetivo de ser más eficientes y tener más beneficios económicos cambiando el enfoque que tenían sobre el producto y adaptándose al cliente.
