@@ -1,20 +1,23 @@
 # Resumen 
-##Introducción
+## Introducción
+
 La gestión ágil de proyectos no es una gestión de anticipación (requisitos, diseño, planificación y
 seguimiento) sino de adaptación (visión, exploración y adaptación).
-##Objetivos de la gestión ágil
+
+## Objetivos de la gestión ágil
+
 Debe garantizar la demanda de la industria actual:
 * Valor: es dar el mayor valor posible al producto, cuando se basa en:
-** Innovación: la permanencia de una empresa depende de lanzar novedades
+Innovación: la permanencia de una empresa depende de lanzar novedades
 continuamente para competir con las otras empresas.
-o Flexibilidad: el producto es valioso por su valor de lanzamiento, adaptación y
+Flexibilidad: el producto es valioso por su valor de lanzamiento, adaptación y
 evolución cuando se realizan actualizaciones o ampliaciones
-• Reducción del tiempo de salida al mercado: la estrategia de la gestión ágil para conseguir
+* Reducción del tiempo de salida al mercado: la estrategia de la gestión ágil para conseguir
 resultado en menor tiempo es:
-o Solapando las fases de desarrollo
-o Entregando partes del producto que el cliente mas necesita. Se puede lanzar la
+Solapando las fases de desarrollo
+Entregando partes del producto que el cliente mas necesita. Se puede lanzar la
 primera versión en el menor tiempo posible.
-• Agilidad: capacidad para producir partes de productos completos en el menor tiempo
+* Agilidad: capacidad para producir partes de productos completos en el menor tiempo
 posible.
 • Flexibilidad: capacidad para adaptar el curso del desarrollo a las características del proyecto
 y a la evolución de los requisitos.
