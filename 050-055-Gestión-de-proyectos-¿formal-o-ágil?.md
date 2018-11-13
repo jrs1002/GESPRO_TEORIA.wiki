@@ -187,7 +187,18 @@ o Los entornos de desarrollo basados en procesos son adecuados para la gestión
 predictiva
 o Los entornos de desarrollo basados en personas son adecuados para la gestión ágil
 # Conceptos
+#### Gestión de proyectos predictiva
+La gestión de proyectos predictiva cuenta con dos premisas principales, el mantener características regulares en todos los proyectos y qu eel objetivo de la ejecución de un proyecto sea lograr el producto previsto, en el tiempo planificado sin desbordar los costes estimados.
 
+
+#### Gestión adaptativa / adaptable
+Con la gestión de equipos adaptable se pide al equipo el mayor valor posible para una visión de un producto.
+
+#### Rigidez 
+La rigidez de un producto se basa en cómo de modificable es un producto.. 
+
+#### Tamaño del sistema
+El problema del tamaño del sistema se da cuando, debido a que existe un gran número de miembros, la comunicación se ve dificultada.
 # Diagrama
 
 # Cuestiones
