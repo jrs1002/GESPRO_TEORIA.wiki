@@ -8,10 +8,11 @@ seguimiento) sino de adaptación (visión, exploración y adaptación).
 
 Debe garantizar la demanda de la industria actual:
 * Valor: es dar el mayor valor posible al producto, cuando se basa en:
-Innovación: la permanencia de una empresa depende de lanzar novedades
-continuamente para competir con las otras empresas.
-Flexibilidad: el producto es valioso por su valor de lanzamiento, adaptación y
-evolución cuando se realizan actualizaciones o ampliaciones
+
+**Innovación**: la permanencia de una empresa depende de lanzar novedades continuamente para competir con las otras empresas.
+
+**Flexibilidad**: el producto es valioso por su valor de lanzamiento, adaptación y evolución cuando se realizan actualizaciones o ampliaciones
+
 * Reducción del tiempo de salida al mercado: la estrategia de la gestión ágil para conseguir
 resultado en menor tiempo es:
 Solapando las fases de desarrollo
