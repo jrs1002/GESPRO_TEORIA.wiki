@@ -7,37 +7,40 @@ seguimiento) sino de adaptación (visión, exploración y adaptación).
 ## Objetivos de la gestión ágil
 
 Debe garantizar la demanda de la industria actual:
-* Valor: es dar el mayor valor posible al producto, cuando se basa en:
+* **Valor**: es dar el mayor valor posible al producto, cuando se basa en:
 
 **Innovación**: la permanencia de una empresa depende de lanzar novedades continuamente para competir con las otras empresas.
 
 **Flexibilidad**: el producto es valioso por su valor de lanzamiento, adaptación y evolución cuando se realizan actualizaciones o ampliaciones
 
-* Reducción del tiempo de salida al mercado: la estrategia de la gestión ágil para conseguir
-resultado en menor tiempo es:
+* **Reducción del tiempo de salida al mercado**: la estrategia de la gestión ágil para conseguir resultado en menor tiempo es:
+
 Solapando las fases de desarrollo
-Entregando partes del producto que el cliente mas necesita. Se puede lanzar la
-primera versión en el menor tiempo posible.
-* Agilidad: capacidad para producir partes de productos completos en el menor tiempo
-posible.
-• Flexibilidad: capacidad para adaptar el curso del desarrollo a las características del proyecto
-y a la evolución de los requisitos.
-• Resultados fiables:
-o Gestión predictiva:
-▪ El objetivo es ejecutar el trabajo planificado (y conocido de antemano) en el
-plazo planificado y por el coste previsto.
-▪ Los procesos son buenos cuando se desarrollan determinados productos de
+Entregando partes del producto que el cliente mas necesita. Se puede lanzar la primera versión en el menor tiempo posible.
+* **Agilidad**: capacidad para producir partes de productos completos en el menor tiempo posible.
+
+* **Flexibilidad**: capacidad para adaptar el curso del desarrollo a las características del proyecto y a la evolución de los requisitos.
+* **Resultados fiables**:
+
+**Gestión predictiva**:
+El objetivo es ejecutar el trabajo planificado (y conocido de antemano) en el plazo planificado y por el coste previsto.
+Los procesos son buenos cuando se desarrollan determinados productos de
 forma repetible, en el tiempo y con los costes previstos.
-o Gestión ágil:
-▪ El objetivo es el valor de los resultados
-▪ Los procesos son buenos, cuando entregan de forma rápida y continua un
+
+**Gestión ágil**:
+El objetivo es el valor de los resultados
+Los procesos son buenos, cuando entregan de forma rápida y continua un
 valor innovador
-3. Las preferencias de la gestión ágil (Manifiesto ágil)
-• Se valora más a las personas y su interacción que a los procesos y las herramientas
-• Se valora más el software que funciona que la documentación exhaustiva.
-• Se valora más la colaboración con el cliente que la negociación contractual.
-• Se valora más la respuesta al cambio que el seguimiento de un plan.
-4. El ciclo del desarrollo ágil
+## Las preferencias de la gestión ágil (Manifiesto ágil)
+* **Se valora más a las personas y su interacción que a los procesos y las herramientas**
+
+* **Se valora más el software que funciona que la documentación exhaustiva.**
+
+* **Se valora más la colaboración con el cliente que la negociación contractual.**
+
+* **Se valora más la respuesta al cambio que el seguimiento de un plan.**
+
+## El ciclo del desarrollo ágil
 Iteraciones: son ciclos breves de desarrollo que se realizan hasta que se decide no evolucionar mas
 el producto.
 Consta de cinco fases:
