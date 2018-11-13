@@ -41,17 +41,16 @@ valor innovador
 * **Se valora más la respuesta al cambio que el seguimiento de un plan.**
 
 ## El ciclo del desarrollo ágil
-Iteraciones: son ciclos breves de desarrollo que se realizan hasta que se decide no evolucionar mas
-el producto.
+**Iteraciones**: son ciclos breves de desarrollo que se realizan hasta que se decide no evolucionar mas el producto.
+
 Consta de cinco fases:
-• Concepto: se crea la visión del producto y se elige al equipo.
-La visión en un factor crítico para el éxito del proyecto. Se necesita saber el concepto de lo
-que se quiere, para conocer el alcance del proyecto. Esa información se compartirá con los
-miembros del equipo.
-• Especulación: se determina las limitaciones del entorno de negocio: coste y agenda, y se
-cierra la primera aproximación de lo que se puede producir.
-El producto se investiga y se construye a partir de su visión. En el desarrollo se confrontan
-las partes terminadas y la situación del entorno en cada momento.
+
+* **Concepto**: se crea la visión del producto y se elige al equipo.
+La visión en un factor crítico para el éxito del proyecto. Se necesita saber el concepto de lo que se quiere, para conocer el alcance del proyecto. Esa información se compartirá con los miembros del equipo.
+
+* **Especulación**: se determina las limitaciones del entorno de negocio: coste y agenda, y se cierra la primera aproximación de lo que se puede producir.
+
+El producto se investiga y se construye a partir de su visión. En el desarrollo se confrontan  las partes terminadas y la situación del entorno en cada momento.
 Esta fase se repite en cada iteración, sin olvidarse de la visión y el alcance del proyecto.
 Consiste en
 o Desarrollar y revisar los requisitos generales
@@ -187,18 +186,7 @@ o Los entornos de desarrollo basados en procesos son adecuados para la gestión
 predictiva
 o Los entornos de desarrollo basados en personas son adecuados para la gestión ágil
 # Conceptos
-#### Gestión de proyectos predictiva
-La gestión de proyectos predictiva cuenta con dos premisas principales, el mantener características regulares en todos los proyectos y qu eel objetivo de la ejecución de un proyecto sea lograr el producto previsto, en el tiempo planificado sin desbordar los costes estimados.
 
-
-#### Gestión adaptativa / adaptable
-Con la gestión de equipos adaptable se pide al equipo el mayor valor posible para una visión de un producto.
-
-#### Rigidez 
-La rigidez de un producto se basa en cómo de modificable es un producto.. 
-
-#### Tamaño del sistema
-El problema del tamaño del sistema se da cuando, debido a que existe un gran número de miembros, la comunicación se ve dificultada.
 # Diagrama
 
 # Cuestiones
