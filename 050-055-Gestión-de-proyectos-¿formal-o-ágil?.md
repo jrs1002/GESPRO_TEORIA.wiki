@@ -1,8 +1,8 @@
 # Resumen 
-1. Introducción
+**Introducción**
 La gestión ágil de proyectos no es una gestión de anticipación (requisitos, diseño, planificación y
 seguimiento) sino de adaptación (visión, exploración y adaptación).
-2. Objetivos de la gestión ágil
+**Objetivos de la gestión ágil**
 Debe garantizar la demanda de la industria actual:
 • Valor: es dar el mayor valor posible al producto, cuando se basa en:
 o Innovación: la permanencia de una empresa depende de lanzar novedades
