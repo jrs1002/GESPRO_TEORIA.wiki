@@ -128,68 +128,64 @@ o Se realiza una reunión al principio de cada sprint, para determinar el trabaj
 realizar, y otra al final para evaluar el resultado
 
 # Gestión de proyectos: ¿Formal o ágil?
-1. ¿Ágil, clásica, predictiva?
+## ¿Ágil, clásica, predictiva?
 Términos empleados para designar a los dos modelos de gestión de proyectos:
-• Predictiva, clásica, tradicional, formal.
-• Ágil, adaptable.
-2. Premisas de la gestión de proyectos predictiva
+
+* Predictiva, clásica, tradicional, formal.
+* Ágil, adaptable.
+
+## Premisas de la gestión de proyectos predictiva
+
 La gestión de proyectos predictiva se ha desarrollado sobre las premisas
-• Todos los proyectos comparten idénticos patrones de ejecución.
-• El objetivo de la ejecución de un proyecto es conseguir el producto definido en costes y
-fechas.
-3. Características de la gestión de proyectos predictiva
-• Universalidad: validez para cualquier tipo de proyecto
-• Carácter predictivo: se elabora un plan de desarrollo para calcular el coste y la fecha. Se
-realizan seguimientos para no desviarse del plan.
+* Todos los proyectos comparten idénticos patrones de ejecución.
+* El objetivo de la ejecución de un proyecto es conseguir el producto definido en costes y fechas.
+
+## Características de la gestión de proyectos predictiva
+* Universalidad: validez para cualquier tipo de proyecto
+* Carácter predictivo: se elabora un plan de desarrollo para calcular el coste y la fecha. Se realizan seguimientos para no desviarse del plan.
+
 4. Hay otras premisas
 La gestión ágil surge al cuestionar la validez de las premisas de la gestión tradicional:
-• No hay una forma única y válida para gestionar cualquier tipo de proyecto.
-o Características diferenciales:
+
+* No hay una forma única y válida para gestionar cualquier tipo de proyecto.
+Características diferenciales:
 ▪ En el resultado se espera un componente innovador
 ▪ Grado de escalabilidad de los requisitos en el desarrollo
 ▪ Coste de prototipado
 ▪ Maleabilidad del producto para modificar su funcionalidad una vez
 desarrollado
-• Hay proyectos que tienen como objetivo valor para el producto, y no funcionalidad, fecha y
-costes.
-5. ¿Cuándo y por qué emplear uno u otro estilo de gestión?
+
+* Hay proyectos que tienen como objetivo valor para el producto, y no funcionalidad, fecha y costes.
+
+## ¿Cuándo y por qué emplear uno u otro estilo de gestión?
 Las características relevantes del proyecto para decidir el estilo de gestión más adecuado son:
-• Prioridad del negocio: qué tiene más importancia: el cumplimiento de la agenda o el valor
-innovador del producto
-o La gestión predictiva: es un modelo construido y especializado en garantizar el
-cumplimiento de los planes
+* Prioridad del negocio: qué tiene más importancia: el cumplimiento de la agenda o el valor innovador del producto
+o La gestión predictiva: es un modelo construido y especializado en garantizar el cumplimiento de los planes
 o La gestión adaptativa: es un modelo construido y especializado en dar el mayor
 valor posible a producto.
-• Estabilidad de los requisitos: se puede saber con certeza y detalle qué es lo que se quiere
-construir, sin que cambien los criterios o las necesidades
-• Rigidez del producto: cuán fácil es modificar el producto
-• Coste de prototipado: depende de si se hace un trabajo bueno a la primera o un trabajo
-aceptable, junto con la relación entre coste de prototipado y el valor que aporta.
-• Criticidad del sistema: si el sistema falla, se degrada o no consigue realizar las funciones de
-los requisitos
-• Tamaño del sistema: se prefiere una comunicación e interacción directa con los implicados
-en el proyecto. En los grandes proyectos existen desarrollos incipientes de prácticas que
-implantan esquemas de agrupamiento y comunicación directa en equipos de hasta 6
-personas.
+* Estabilidad de los requisitos: se puede saber con certeza y detalle qué es lo que se quiere construir, sin que cambien los criterios o las necesidades
+
+* Rigidez del producto: cuán fácil es modificar el producto
+
+* Coste de prototipado: depende de si se hace un trabajo bueno a la primera o un trabajo aceptable, junto con la relación entre coste de prototipado y el valor que aporta.
+* Criticidad del sistema: si el sistema falla, se degrada o no consigue realizar las funciones de los requisitos
+* Tamaño del sistema: se prefiere una comunicación e interacción directa con los implicados en el proyecto. En los grandes proyectos existen desarrollos incipientes de prácticas que implantan esquemas de agrupamiento y comunicación directa en equipos de hasta 6 personas.
+
 Las características relevantes de la organización para facilitar la elección del modelo de gestión más
 adecuado son:
-• Nivel profesional:
-o Si el objetivo del proyecto es una ejecución controlada de un plan detallado, se
-utiliza un modelo de gestión predictiva. La capacidad de los procesos empleados en
-la organización son los que garantizan el resultado.
-o Si el objetivo del proyecto es el valor del producto, se utiliza un modelo de
-desarrollo ágil. Son las personas las que garantizan el resultado, por lo tanto, el
-equipo debe estar compuesto por personas con el mayor conocimiento y
-experiencia posible
-• Cultura organizativa:
+* Nivel profesional:
+o Si el objetivo del proyecto es una ejecución controlada de un plan detallado, se utiliza un modelo de gestión predictiva. La capacidad de los procesos empleados en la organización son los que garantizan el resultado.
+o Si el objetivo del proyecto es el valor del producto, se utiliza un modelo de desarrollo ágil. Son las personas las que garantizan el resultado, por lo tanto, el equipo debe estar compuesto por personas con el mayor conocimiento y experiencia posible
+* Cultura organizativa:
 o Si se realiza un ejecución sistemática y controlada del proceso, no se necesita una
 cultura organizativa
 o Si se desarrolla un trabajo basado en el talento de las personas no se puede utilizar
 ambientes controlado, normalizados y jerarquizados
-• Entorno de desarrollo:
-o Los entornos de desarrollo basados en procesos son adecuados para la gestión
-predictiva
+* Entorno de desarrollo:
+o Los entornos de desarrollo basados en procesos son adecuados para la gestión predictiva
 o Los entornos de desarrollo basados en personas son adecuados para la gestión ágil
+
+
 # Conceptos
 
 # Diagrama
