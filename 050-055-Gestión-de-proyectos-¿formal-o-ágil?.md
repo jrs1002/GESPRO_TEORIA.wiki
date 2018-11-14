@@ -52,23 +52,20 @@ La visión en un factor crítico para el éxito del proyecto. Se necesita saber 
 
 El producto se investiga y se construye a partir de su visión. En el desarrollo se confrontan  las partes terminadas y la situación del entorno en cada momento.
 Esta fase se repite en cada iteración, sin olvidarse de la visión y el alcance del proyecto.
-Consiste en
-o Desarrollar y revisar los requisitos generales
-o Tener una lista con las funcionalidades esperadas
-o Tener un plan de entrega (fecha de versiones, hitos e iteraciones), para saber el
-esfuerzo que consumirá el proyecto en el tiempo
-o Según las características del proyecto se puede añadir un plan para gestionar los
-riesgos
-• Exploración: se desarrolla el incremento del producto añadiendo las funcionalidades de la
-fase anterior.
-• Revisión: equipo y usuario revisan lo construido hasta el momento. Trabajan y operan con
-el producto real contrastándolo con el objetivo.
-• Cierre: cuando se llega a la fecha de entrega de una versión, se obtiene el producto
-esperado. Se trata de un producto que necesita mejoras frecuentes para no quedar
-obsoleto. No es un fin del proyecto.
-Mantenimiento es continuar con el proyecto a través de ciclos incrementales hacia la
-siguiente versión para acercarse a la visión del producto.
-5. Principales modelos de gestión ágil
+Consiste en:
+**Desarrollar y revisar los requisitos generales**
+**Tener una lista con las funcionalidades esperadas**
+**Tener un plan de entrega (fecha de versiones, hitos e iteraciones), para saber el esfuerzo que consumirá el proyecto en el tiempo**
+**Según las características del proyecto se puede añadir un plan para gestionar los riesgos**
+
+* **Exploración**: se desarrolla el incremento del producto añadiendo las funcionalidades de la fase anterior.
+
+* **Revisión**: equipo y usuario revisan lo construido hasta el momento. Trabajan y operan con el producto real contrastándolo con el objetivo.
+
+* **Cierre**: cuando se llega a la fecha de entrega de una versión, se obtiene el producto esperado. Se trata de un producto que necesita mejoras frecuentes para no quedar obsoleto. No es un fin del proyecto.
+
+Mantenimiento es continuar con el proyecto a través de ciclos incrementales hacia la siguiente versión para acercarse a la visión del producto.
+## Principales modelos de gestión ágil
 El desarrollo ágil surgió en empresas de productos tecnológicos, fue identificado por Nonaka y
 Takeuchi en los años 80 y a partir de los 90 diferentes profesionales del desarrollo del software
 incorporaron sus principios en sus entornos de trabajo. De esas implementaciones ágiles, las que
