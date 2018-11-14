@@ -52,10 +52,15 @@ La visión en un factor crítico para el éxito del proyecto. Se necesita saber 
 
 El producto se investiga y se construye a partir de su visión. En el desarrollo se confrontan  las partes terminadas y la situación del entorno en cada momento.
 Esta fase se repite en cada iteración, sin olvidarse de la visión y el alcance del proyecto.
+
 Consiste en:
+
 **Desarrollar y revisar los requisitos generales**
+
 **Tener una lista con las funcionalidades esperadas**
+
 **Tener un plan de entrega (fecha de versiones, hitos e iteraciones), para saber el esfuerzo que consumirá el proyecto en el tiempo**
+
 **Según las características del proyecto se puede añadir un plan para gestionar los riesgos**
 
 * **Exploración**: se desarrolla el incremento del producto añadiendo las funcionalidades de la fase anterior.
@@ -65,61 +70,64 @@ Consiste en:
 * **Cierre**: cuando se llega a la fecha de entrega de una versión, se obtiene el producto esperado. Se trata de un producto que necesita mejoras frecuentes para no quedar obsoleto. No es un fin del proyecto.
 
 Mantenimiento es continuar con el proyecto a través de ciclos incrementales hacia la siguiente versión para acercarse a la visión del producto.
+
 ## Principales modelos de gestión ágil
-El desarrollo ágil surgió en empresas de productos tecnológicos, fue identificado por Nonaka y
-Takeuchi en los años 80 y a partir de los 90 diferentes profesionales del desarrollo del software
-incorporaron sus principios en sus entornos de trabajo. De esas implementaciones ágiles, las que
-abordan la gestión del proyecto son:
-• ASD (Adaptative Software Development): es el modelo de implementación de patrones
-ágiles para el desarrollo software. Divide las fases de la gestión ágil de la siguiente forma:
-o Especulación: tiene 5 pasos:
+El desarrollo ágil surgió en empresas de productos tecnológicos, fue identificado por Nonaka y Takeuchi en los años 80 y a partir de los 90 diferentes profesionales del desarrollo del software incorporaron sus principios en sus entornos de trabajo. De esas implementaciones ágiles, las que abordan la gestión del proyecto son:
+
+* **ASD (Adaptative Software Development)**: es el modelo de implementación de patrones ágiles para el desarrollo software. Divide las fases de la gestión ágil de la siguiente forma:
+Especulación: tiene 5 pasos:
+
 ▪ Determinar la misión de proyecto
+
 ▪ Fijar un marco temporal del proyecto
+
 ▪ Determinar el nº de iteraciones y la duración
+
 ▪ Definir el objetivo de cada iteración
+
 ▪ Asignar una funcionalidad a cada iteración
-o Colaboración: desarrollo concurrente del trabajo de construcción y gestión del
-producto.
+
+**Colaboración**: desarrollo concurrente del trabajo de construcción y gestión del producto.
 o Aprendizaje: en cada iteración se revisa:
-▪ Calidad, con los criterios del cliente y de los técnicos
-▪ Funcionalidad desarrollada
-▪ Estado del proyecto
-▪ Características básicas:
-• Trabajo orientado y guiado por la misión del proyecto
-• Basado en la funcionalidad
-• Desarrollo iterativo y acotado temporalmente
-• Guiado por los riesgos
-• Trabajo tolerante al cambio
-• AUP (Agile Unified Process): es una versión simplificada de Rational Unified Process. Divide
-el ciclo de desarrollo en 4 fases:
-o Inicio: identifica el alcance y la dimensión del proyecto, la arquitectura y el
-presupuesto del cliente
+** Calidad, con los criterios del cliente y de los técnicos
+** Funcionalidad desarrollada
+** Estado del proyecto
+** Características básicas:
+** Trabajo orientado y guiado por la misión del proyecto
+** Basado en la funcionalidad
+** Desarrollo iterativo y acotado temporalmente
+** Guiado por los riesgos
+** Trabajo tolerante al cambio
+
+* **AUP (Agile Unified Process)**: es una versión simplificada de Rational Unified Process. Divide el ciclo de desarrollo en 4 fases:
+o Inicio: identifica el alcance y la dimensión del proyecto, la arquitectura y el presupuesto del cliente
 o Elaboración: confirmación de la idoneidad de la arquitectura
 o Construcción: desarrollo incremental del sistema, siguiendo las prioridades
 implicadas
 o Transición: validación e implantación del sistema
-• Crystal: describe un conjunto de metodologías junto con los criterios para seleccionar la más
-apropiada al proyecto. Los parámetros son la criticidad (dimensión de las pérdidas que
-ocasionaría un malfuncionamiento del sistema) y el tamaño del sistema a construir.
+
+* **Crystal**: describe un conjunto de metodologías junto con los criterios para seleccionar la más apropiada al proyecto. Los parámetros son la criticidad (dimensión de las pérdidas que ocasionaría un malfuncionamiento del sistema) y el tamaño del sistema a construir.
+
 Fundamentos:
 o Desarrollo iterativo e incremental
 o Duración max de una iteración :4 meses. Recomendación 1-3 meses
 o Importan más las personas que los procesos
 o Se valora la comunicación directa
 o Se pueden introducir prácticas de otros modelos agiles
-• DSDM: es un modelo de procesos para desarrollo de sistemas software. Los ciclos de
+* **DSDM**: es un modelo de procesos para desarrollo de sistemas software. Los ciclos de
 desarrollo están formados por 5 fases:
 o Pre-proyecto
 o Estudio de la viabilidad y del negocio
 o Iteración del modelo funcional y del diseño y desarrollo
 o Implementación
 o Post-desarrollo
-• Scrum: se basa en el principio ágil de desarrollo iterativo e incremental
+* **Scrum**: se basa en el principio ágil de desarrollo iterativo e incremental
 o Sprint: periodo de trabajo para desarrollar un incremento del producto. Duración
 entre 1 y 4 semanas o 60 días.
 o Se realiza una reunión al principio de cada sprint, para determinar el trabajo a
 realizar, y otra al final para evaluar el resultado
-Gestión de proyectos: ¿Formal o ágil?
+
+# Gestión de proyectos: ¿Formal o ágil?
 1. ¿Ágil, clásica, predictiva?
 Términos empleados para designar a los dos modelos de gestión de proyectos:
 • Predictiva, clásica, tradicional, formal.
