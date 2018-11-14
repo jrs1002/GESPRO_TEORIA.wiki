@@ -144,7 +144,7 @@ La gestión de proyectos predictiva se ha desarrollado sobre las premisas
 * Universalidad: validez para cualquier tipo de proyecto
 * Carácter predictivo: se elabora un plan de desarrollo para calcular el coste y la fecha. Se realizan seguimientos para no desviarse del plan.
 
-4. Hay otras premisas
+## Hay otras premisas
 La gestión ágil surge al cuestionar la validez de las premisas de la gestión tradicional:
 
 * No hay una forma única y válida para gestionar cualquier tipo de proyecto.
