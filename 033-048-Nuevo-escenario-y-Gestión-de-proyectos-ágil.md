@@ -83,11 +83,10 @@ Tiene su origen en los años 80 con las técnicas que adoptaron algunas empresas
 ASD -> Implementa patrones ágiles para el desarrollo del software. 
 
 AUP -> Divide ciclo de desarrollo en 4 fases: inicio, elaboración, construcción y transición:
-            * INICIO: identificación del alcance y dimensión del proyecto, propuesta de la arquitectura y del presupuesto 
-            del cliente.
-            * ELABORACIÓN: Confirmación de la idoneidad de la arquitectura.
-            * CONSTRUCCIÓN: Desarrollo incremental del sistema, siguiendo las prioridades funcionales de los implicados.
-            * TRANSICIÓN: Validación e implantación del sistema. 
+ * INICIO: identificación del alcance y dimensión del proyecto, propuesta de la arquitectura y del presupuesto del cliente.
+ * ELABORACIÓN: Confirmación de la idoneidad de la arquitectura.
+ * CONSTRUCCIÓN: Desarrollo incremental del sistema, siguiendo las prioridades funcionales de los implicados.
+ * TRANSICIÓN: Validación e implantación del sistema. 
 
 CRYSTAL -> Modelo que describe un conjunto de metodologías y los criterios de estas para escoger la más adecuada para el proyecto. 
 
