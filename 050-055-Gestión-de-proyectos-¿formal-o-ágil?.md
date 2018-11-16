@@ -191,3 +191,44 @@ o Los entornos de desarrollo basados en personas son adecuados para la gestión 
 # Diagrama
 
 # Cuestiones
+
+## 11. ¿Cuáles son las premisas de la gestión de proyectos predictiva?
+* Todos los proyectos mantienen características y comportamientos regulares.
+* El objetivo de la ejecución de un proyecto es lograr el producto previsto en el tiempo planificado sin desbordar los costes estimados.
+## 12. ¿Cuáles son las características de la gestión de proyectos predictiva? 
+* Universalidad: Los proyectos comparten patrones comunes de ejecución. Las prácticas de gestión se basan en estos patrones comunes y resultan válidas para cualquier tipo de proyecto.
+* Carácter predictivo: La gestión clásica define con detalle cuál es el “producto previsto”
+y elabora un plan de desarrollo, a partir del cual calcula costes y fechas.
+## 13.¿Cuáles son las premisas que cimentan el desarrollo de la gestión de proyectos?
+* Todos los proyectos comparten idénticos patrones de ejecución.
+* El objetivo es conseguir el producto definido en costes y fechas.
+##14.¿Cuáles son las características relevantes para decidir el estilo de gestión más adecuado?
+1. Estabilidad de los requisitos.
+2. Rigidez del producto.
+3. Coste de prototipado.
+4. Criticidad del sistema.
+5. Tamaño del sistema.
+## 15.¿Qué es la rigidez del producto?
+Es la capacidad del producto de sufrir modificaciones.
+## 16. ¿Qué es la estabilidad de los requisitos?
+Es el detalle con el que están especificados los requisitos al comienzo del proyecto junto con
+la probabilidad de que sufran modificaciones.
+## 17. ¿Qué es el coste de prototipado?
+Es el valor conseguido para el producto tras analizarlo detenidamente y comprobar el nivel
+de consistencia que tiene y haciendo pruebas.
+## 18. ¿Que es tamaño de sistema?
+Es la cantidad de personas que constituyen el equipo o los equipos que vayan a desarrollar el
+proyecto. Cuanto mayor sea el proyecto, más grande será el tamaño del sistema.
+## 19. ¿Qué es criticidad de sistema?
+Es la capacidad del sistema de reaccionar en caso de que el sistema falle, se degrade o no
+consiga realizar las funciones de los requisitos junto con el impacto tiene en la seguridad o en el rendimiento.
+## 20. ¿Cuáles son las condiciones de la organización?
+Las organizaciones para ejecutar proyectos son: personas, procesos y tecnología.
+Los resultados de la gestión ágil dependen más del valor de las personas que de los procesos
+de la organización, por lo que las condiciones de la organización van en función de las
+características de las personas que son:
+* Los resultados de las personas son “sensibles” al entorno, es decir, la falta de
+motivación y los ambientes laborales hostiles influyen negativamente reduciendo
+significativamente el valor intelectual del trabajo.
+* Cuando el trabajo depende del talento, la diferencia de valor entre los mediocres y los
+mejores es muy grande.
