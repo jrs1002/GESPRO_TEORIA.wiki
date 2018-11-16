@@ -93,12 +93,9 @@ CRYSTAL -> Modelo que describe un conjunto de metodologías y los criterios de e
 DSDM -> Modelo basado en el principio ágil de desarrollo iterativo e incremental. Al período de trabajo para desarrollar un incremento de producto lo denomina “sprint”. 
 
 SCRUM -> Modelo que se caracteriza por dar importancia:
-            • Más en las personas y su interacción que en los procesos y las herramientas
-
-            • Más en los resultados que funcionan que en la documentación exhaustiva
-
-            • Más en la colaboración con el cliente que en la negociación contractual
-
-            • Más en la capacidad de respuesta al cambio que en el seguimiento de un plan. 
+ * Más en las personas y su interacción que en los procesos y las herramientas
+ * Más en los resultados que funcionan que en la documentación exhaustiva
+ * Más en la colaboración con el cliente que en la negociación contractual
+ * Más en la capacidad de respuesta al cambio que en el seguimiento de un plan. 
 
 XBreed -> Modelo que combina el Scrum para la gestión del proyecto, y Extreme Programming como prácticas de desarrollo.
