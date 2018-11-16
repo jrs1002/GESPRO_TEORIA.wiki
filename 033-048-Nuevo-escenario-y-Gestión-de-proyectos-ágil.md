@@ -80,13 +80,13 @@ Tiene su origen en los años 80 con las técnicas que adoptaron algunas empresas
 
 ### 10.  Enumera los principales modelos de gestión ágil y da una breve descripción acerca de ellos.
 
-ASD -> Implementa patrones ágiles para el desarrollo del software. |
+ASD -> Implementa patrones ágiles para el desarrollo del software. 
 AUP -> Divide ciclo de desarrollo en 4 fases: inicio, elaboración, construcción y transición:
-            • INICIO: identificación del alcance y dimensión del proyecto, propuesta de la arquitectura y del presupuesto 
+            * INICIO: identificación del alcance y dimensión del proyecto, propuesta de la arquitectura y del presupuesto 
             del cliente.
-            • ELABORACIÓN: Confirmación de la idoneidad de la arquitectura.
-            • CONSTRUCCIÓN: Desarrollo incremental del sistema, siguiendo las prioridades funcionales de los implicados.
-            • TRANSICIÓN: Validación e implantación del sistema. |
+            * ELABORACIÓN: Confirmación de la idoneidad de la arquitectura.
+            * CONSTRUCCIÓN: Desarrollo incremental del sistema, siguiendo las prioridades funcionales de los implicados.
+            * TRANSICIÓN: Validación e implantación del sistema. 
 CRYSTAL -> Modelo que describe un conjunto de metodologías y los criterios de estas para escoger la más adecuada para el proyecto. 
 DSDM -> Modelo basado en el principio ágil de desarrollo iterativo e incremental. Al período de trabajo para desarrollar un incremento de producto lo denomina “sprint”. 
 SCRUM -> Modelo que se caracteriza por dar importancia:
