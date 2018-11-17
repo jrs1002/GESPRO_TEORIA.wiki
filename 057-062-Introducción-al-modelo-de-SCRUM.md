@@ -32,3 +32,40 @@ Los valores que definen al modelo Scrum son:
 # Diagrama
 ![57-62](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/Diagrama%2057-62.png)
 # Cuestiones
+
+### 21. ¿Cuál es el origen del SCRUM? 
+
+El SCRUM tiene su origen a mediados de los años 80 con las prácticas realizadas por Hirotaka  Takeuchi e Ikujijo Nonaka.  
+Estas prácticas a su vez fueron observaciones que estos habían realizado a empresas tecnológicas, aunque también se pueden aplicar a empresas de otro tipo. 
+
+### 22. ¿Cómo se controla la evolución del proyecto? 
+
+Con revisión de iteraciones, desarrollo incremental, desarrollo evolutivo, colaboración, visión general del proceso y auto organización. 
+
+### 23 ¿Qué es la planificación del sprint? 
+
+ Trabajo previo al comienzo del sprint en el que se especifica el trabajo que va a ser llevado a cabo y los objetivos que se deben conseguir.  
+
+### 24 ¿De qué fases están formadas las reuniones? 
+
+Planificación del sprint y seguimiento del mismo. 
+
+### 25. ¿Qué es el seguimiento del sprint? 
+
+Revisión diaria en la que cada miembro describe el trabajo que realizó el día anterior, lo que tiene previsto realizar hoy y los impedimentos que deben eliminarse para lograr la tarea que se ha propuesto. 
+
+### 26. ¿Cuáles son los elementos? 
+
+Pila de producto, pila de sprint e incremento. 
+
+### 27. ¿Qué son los roles? 
+
+Son los grupos que intervienen en el proyecto. 
+
+### 28. ¿Por qué personas está formado el grupo de los comprometidos? 
+
+Por el propietario del proyecto y el equipo 
+
+### 29. ¿Quiénes son los implicados del proyecto? 
+
+Son todos los interesados como pueden ser la dirección general, la dirección comercial, usuarios de marketing... 
