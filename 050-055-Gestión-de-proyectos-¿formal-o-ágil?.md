@@ -127,20 +127,20 @@ entre 1 y 4 semanas o 60 días.
 o Se realiza una reunión al principio de cada sprint, para determinar el trabajo a
 realizar, y otra al final para evaluar el resultado
 
-# Gestión de proyectos: ¿Formal o ágil?
-## ¿Ágil, clásica, predictiva?
+## Gestión de proyectos: ¿Formal o ágil?
+#### ¿Ágil, clásica, predictiva?
 Términos empleados para designar a los dos modelos de gestión de proyectos:
 
 * Predictiva, clásica, tradicional, formal.
 * Ágil, adaptable.
 
-## Premisas de la gestión de proyectos predictiva
+#### Premisas de la gestión de proyectos predictiva
 
 La gestión de proyectos predictiva se ha desarrollado sobre las premisas
 * Todos los proyectos comparten idénticos patrones de ejecución.
 * El objetivo de la ejecución de un proyecto es conseguir el producto definido en costes y fechas.
 
-## Características de la gestión de proyectos predictiva
+#### Características de la gestión de proyectos predictiva
 * Universalidad: validez para cualquier tipo de proyecto
 * Carácter predictivo: se elabora un plan de desarrollo para calcular el coste y la fecha. Se realizan seguimientos para no desviarse del plan.
 
@@ -187,6 +187,14 @@ o Los entornos de desarrollo basados en personas son adecuados para la gestión 
 
 
 # Conceptos
+* Gestión predictiva: se basa en un modelo construido y especializado en garantizar el cumplimiento de los planes.
+* Gestión adaptativa: es un modelo construido y especializado en dar el mayor valor posible a producto.
+* Prioridad de negocio: la gestión adaptable se basa en darle el mayor valor posible al producto pero manteniendo un plan de seguimiento.
+* Rigidez del producto: capacidad de modificación de un producto.
+* Coste del prototipado: Es importante darle valor al prototipo ya que puede dar lugar a modificaciones del producto final que sin este no se hubieran llevado a cabo, incluso al abandono del proyecto.
+* Criticidad del sistema: si el sistema falla, se degrada o no consigue realizar las funciones de los requisitos.Existen diferentes criterios de criticidad.
+* Tamaño del sistema: en la realización del proyecto es preferible el trabajo en grupos de tamaño reducido, de no más de 6 miembros, ya que si no, la comunicación se debilita.
+* Entorno de desarrollo: Los entornos de desarrollo basados en procesos son adecuados para modelos de gestión predictiva, mientras que los entornos de desarrollo basados en las personas son adecuados para modelos de gestión ágil.
 
 # Diagrama
 ![](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/Diagrama50-55.png)
