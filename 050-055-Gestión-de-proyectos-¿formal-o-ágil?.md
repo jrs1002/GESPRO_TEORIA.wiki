@@ -189,7 +189,7 @@ o Los entornos de desarrollo basados en personas son adecuados para la gestión 
 # Conceptos
 
 # Diagrama
-
+![](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/Diagrama50-55.png)
 # Cuestiones
 
 ## 11. ¿Cuáles son las premisas de la gestión de proyectos predictiva?
