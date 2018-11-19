@@ -28,6 +28,44 @@ Los valores que definen al modelo Scrum son:
 •	Información, transparencia y visibilidad
 
 # Conceptos
+1. Introducción al modelo
+Scrum es un modelo ágil de desarrollo, que toma forma de las prácticas de trabajo, que a partir de los 80 comienzan a adoptar algunas empresas tecnológicas, y que Nonaka y Takeuchi acuñaron como "Campos de Scrum".
+El modelo Scrum, aplicado al desarrollo de software, emplea el principio ágil: "desarrollo iterativo e incremental", denominando sprint a cada iteración de desarrollo. Se gestiona la evolución de las iteraciones en breves reuniones diarias, dónde todo el equipo revisa el trabajo del día anterior y el previsto de mañana
+2. Control de la evolución del proyecto
+Las prácticas empleadas por Scrum para mantener un control ágil en el proyecto son:
+• Revisión de las iteraciones: al finalizar una iteración (sprint), todo el equipo revisa el proyecto. La duración del sprint es el periodo máx. para reconducir una desviación en el proyecto.
+• Desarrollo incremental: implica que al finalizar una iteración se obtiene una parte del producto operativa y se puede inspeccionar y evaluar
+• Desarrollo evolutivo: el modelo de gestión ágil se emplea para trabajar en entornos de incertidumbre e inestabilidad de requisitos. Para ello se adoptan técnicas que permiten evolucionar sin degradar la calidad de la arquitectura.
+Durante el desarrollo se genera el diseño y la arquitectura final de forma evolutiva
+• Auto-organización del equipo: los equipos poseen márgenes de decisión para tomar las decisiones que consideren oportunas
+• Colaboración: las prácticas y el entorno de trabajo facilitan la colaboración del equipo. Esto es necesario, ya que para que funcione la autoorganización, cada miembro del equipo debe colaborar con los demás. Según sus capacidades
+• Visión general del proceso:
+Sprint = a cada iteración de desarrollo. Como máx. pueden durar 2 meses, pero se recomiendo 1. Además, es el núcleo que proporciona la base de desarrollo iterativo e incremental
+Los artefactos del modelo (los elementos que conforman el desarrollo del Scrum)son:
+• Reuniones:
+o Planificación del sprint: jornada previa al inicio de cada sprint donde se indica el objetivo y el trabajo a realizar con cada iteración
+o Seguimiento del sprint: breve revisión diaria donde cada miembro describe
+▪ El trabajo realizado el día anterior
+▪ El que tiene previsto realizar
+▪ Cosas que pueden necesitar o limitar el trabajo
+Cada persona actualiza la pila de sprint con el tiempo pendiente de su tarea y el grafico de monitorización del avance del sprint (Burn-down)
+o Revisión del sprint: análisis y revisión del elemento generado
+• Elementos:
+o Pila del producto o product backlog: lista de requisitos de usuario, que a partir de la visión inicial el producto crece y evoluciona durante el desarrollo
+o Pila del sprint o sprint backlog: lista de tareas de trabajos que debe realizar el equipo durante el sprint para generar el incremento previsto
+o Incremento: resultado de cada sprint
+• Roles: todas las personas implicadas en el proyecto pertenecen a dos grupos: comprometidos (cerdos) e implicados(gallinas)
+o Propietario del producto (cerdo): es la persona responsable de logar el mayor valor del producto para clientes, usuarios y el resto de implicados
+o Equipo (Cerdo): grupo de trabajo que desarrolla el producto
+o Scrum Manager(Gallina): responsable del funcionamiento de la metodología scrum en la organización
+o Otros interesados(gallina)
+• Valores: ayudan a gestionar la organización de las personas y del flujo de trabajos.
+Los valores que hacen posible a las prácticas de Scrum crear "campos de Scrum" son:
+o Autonomía (empowerment) del equipo: pueden auto-organizarse y tomar decisiones sobre el desarrollo
+o Respeto en el equipo: los miembros deben confiar entre ellos y respetar sus conocimientos y capacidades
+o Responsabilidad y auto-disciplina
+o Centrarse en la tarea: el trabajo se centra en el valor del cliente y el desarrollo de lo comprometido.
+o Información, transparencia y visibilidad del desarrollo del proyecto
 
 # Diagrama
 ![57-62](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/Diagrama%2057-62.png)
