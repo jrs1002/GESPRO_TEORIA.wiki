@@ -34,6 +34,7 @@ Parte de producto realizada en un sprint, y potencialmente entregable: terminada
 # Glosario de términos 
 
 # Diagrama conceptual
+![Gespro diagram 65-72](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/Untitled%20Diagram%20(1).png)
 
 # Cuestiones
 ### 1. ¿Cuáles son las responsabilidades del SCRUM en cuanto a Management? 
