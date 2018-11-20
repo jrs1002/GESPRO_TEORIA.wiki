@@ -1,4 +1,35 @@
 # Resumen
+### Roles y responsabilidades del proyecto
+El conjunto de responsabilidades que se deben cubrir de forma coordinada y alineada con la visión de la organización, se clasifican en las tres categorías siguientes:
+#### Responsabilidades generales Scrum Management
+1. De management
+* Equilibrio sistémico de la organización
+* Coherencia del modelo
+* Medios y formación
+2. De procesos
+* Configuración de Scrum
+* Mejora continua
+* Garantía de funcionamiento de Scrum en cada proyecto
+3. De producción
+* Producto
+* Auto-organización
+* Tecnología ágil
+#### Responsabilidades y roles del producto
+Roles fijos:
+* SCRUM Master: responsable del funcionamiento del Scrum
+* Propietario del producto: responsable de la gestión del producto
+* Equipo: responsable de la auto-organización y del uso de prácticas y tecnologías ágiles. Además, debe garantizar el uso de SCRUM en el proyecto cuando no está el SCRUM manager.
+
+### Los elementos de Scrum
+#### Requisitos en el desarrollo ágil
+* Requisitos del sistema: Son responsabilidad del , del “propietario del producto” en el caso de Scrum. 
+* Requisitos de software.
+#### Requisitos y visión del producto
+Se emplean dos pilas para registrar los requisitos:
+1. Pila de producto. Se almacenan los requisitos del sistema, con funcionalidades definidas, priorizadas y estimadas.
+2. Pila del sprint. Se almacenan los requisitos de software, con el esfuerzo de cada tarea, asignaciones y duraciones.
+#### Incremento 
+Parte de producto realizada en un sprint, y potencialmente entregable: terminada y probada.
 
 # Glosario de términos 
 
