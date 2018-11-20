@@ -13,9 +13,9 @@
 
 **Revisión del sprint:** Reunión realizada al final del sprint en la que, con una duración máxima de 4 horas, el equipo presenta al propietario del producto, clientes, usuarios, gestores… el incremento construido en el sprint.
 
-**Feedback del producto:** hito de seguimiento de la construcción del sistema, e información para mejorar el valor de la visión del producto.
+**Feedback del producto:** Hito de seguimiento de la construcción del sistema, e información para mejorar el valor de la visión del producto.
 
-**Feedback para el Scrum Manager:** buenas prácticas y problemas durante el sprint.
+**Feedback para el Scrum Manager:** Buenas prácticas y problemas durante el sprint.
 
 
 # Diagrama conceptual
