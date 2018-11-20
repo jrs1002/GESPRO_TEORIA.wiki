@@ -42,9 +42,9 @@ Parte de producto realizada en un sprint, y potencialmente entregable: terminada
 
 **Scrum Manager – Team Leader:** Es el responsable del funcionamiento de Scrum en el proyecto, cubriendo los aspectos siguientes que la organización necesite según el conocimiento, experiencia con el modelo… o aquellos que no cubra con otras personas con la formación e idoneidad adecuada.
 
-**Pila del producto o “Product Backlog”:**  Lista de funcionalidades que necesita el cliente. Esta se sitúa en el área de necesidades de negocio desde el punto de vista del cliente. Es el área que, en la ingeniería del software tradicional, cubren los requisitos del sistema o ConOps (Concept of Operations). Es un documento vivo, en constante evolución durante el desarrollo del sistema.
+**Pila del producto o “Product Backlog”:** Lista de funcionalidades que necesita el cliente. Esta se sitúa en el área de necesidades de negocio desde el punto de vista del cliente. Es el área que, en la ingeniería del software tradicional, cubren los requisitos del sistema o ConOps (Concept of Operations). Es un documento vivo, en constante evolución durante el desarrollo del sistema.
 
-**Pila del sprint o “Sprint Backlog”: **Lista de tareas que se realizan en un sprint. Esta cubre la especificación de los requisitos de software necesarios para dar respuesta a las funcionalidades esperadas por el cliente. Para cada tarea de la pila del sprint se indica la persona que la tiene asignada y el tiempo de trabajo previsto. Durante el sprint el equipo actualiza a diario en la pila del sprint los tiempos pendientes de cada tarea.
+**Pila del sprint o “Sprint Backlog”:** Lista de tareas que se realizan en un sprint. Esta cubre la especificación de los requisitos de software necesarios para dar respuesta a las funcionalidades esperadas por el cliente. Para cada tarea de la pila del sprint se indica la persona que la tiene asignada y el tiempo de trabajo previsto. Durante el sprint el equipo actualiza a diario en la pila del sprint los tiempos pendientes de cada tarea.
 
 **Incremento:** Incremento es la parte de producto desarrollada en un sprint, y se debe encontrar completamente terminada y probada
 
