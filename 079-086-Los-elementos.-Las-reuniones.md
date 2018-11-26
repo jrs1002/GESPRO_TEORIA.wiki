@@ -42,6 +42,24 @@ Es una reunión diaria breve de 15 min donde le equipo revisa la evolución de s
 
 * Pila del sprint y grafico de avance (Burn-Down) actualizado
 
+### Revisión del sprint
+Reunión que se realiza al final del sprint dura 4h, el equipo presenta al propietario del producto el incremento construido en el sprint
+
+**Objetivos**
+* Informar al propietario sobre el progreso del sistema, mientras ve y prueba el incremento tanto el propietario como el equipo realizan un feedback para evoluciona la pila de product
+
+**Precondiciones**
+* Se incluye el sprint y asisten todos los implicados del proyecto incluido en cliente
+
+**Entrada**
+* Incremento terminado
+
+**Resultado**
+* Feedback para el propietario y al scrum manager
+* Se indica cuando será la próxima reunión de siguiente sprint
+
+**Retrospectiva**
+* Reunión retrospectiva se centra en cómo se está construyendo el producto para analizar los problemas y realizar mejoras agiles
 # Glosario de términos 
 **Planificación del sprint:** En esta reunión se toman como base las prioridades y necesidades de negocio del cliente, y se determina cuáles y cómo van a ser las funcionalidades que incorporará el producto tras el siguiente sprint.
 
