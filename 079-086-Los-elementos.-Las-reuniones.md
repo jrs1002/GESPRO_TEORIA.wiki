@@ -1,6 +1,6 @@
 # Resumen
-##Scrum: Las reuniones
-###Introducción
+## Scrum: Las reuniones
+### Introducción
 La gestión y evolución de un proyecto con Scrum se determina en tres reuniones:
 * Planificación del sprint:
 * Seguimiento del sprint.
