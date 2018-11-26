@@ -25,12 +25,20 @@ Duración máxima de la planificación del sprint es de 1 día.
 
 **Funciones de rol del scrum manager**
 * Pizarra de trabajo:
-** En el área superior se coloca la capacidad real del sprint y al final una nota con los objetivos
+1. En el área superior se coloca la capacidad real del sprint y al final una nota con los objetivos
 
-** Una franja para ordenar los elementos de la pila de productos de mayor a menor prioridad
+2. Una franja para ordenar los elementos de la pila de productos de mayor a menor prioridad
 
-** Una franja paralela para descomponer los elementos de la pila de productos en tareas de la pila de sprint
+3. Una franja paralela para descomponer los elementos de la pila de productos en tareas de la pila de sprint
+### Seguimiento del sprint
+Es una reunión diaria breve de 15 min donde le equipo revisa la evolución de sprint. Cada uno expone la tarea en la que esta trabajando, en la que va a trabajar y si se ha encontrado alguna limitación. Cada miembro actualiza la pila de sprint con las tareas terminadas o el tiempo pendiente de sus tareas
+**Entrada**
 
+* Pila de sprint y grafico de avance (Burn-down) actualizado con la información de la reunión anterior
+* Información de las tareas realizadas por los miembros de equipo
+**Resultados**
+
+* Pila del sprint y grafico de avance (Burn-Down) actualizado
 
 # Glosario de términos 
 **Planificación del sprint:** En esta reunión se toman como base las prioridades y necesidades de negocio del cliente, y se determina cuáles y cómo van a ser las funcionalidades que incorporará el producto tras el siguiente sprint.
