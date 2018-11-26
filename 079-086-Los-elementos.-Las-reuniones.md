@@ -32,10 +32,12 @@ Duración máxima de la planificación del sprint es de 1 día.
 3. Una franja paralela para descomponer los elementos de la pila de productos en tareas de la pila de sprint
 ### Seguimiento del sprint
 Es una reunión diaria breve de 15 min donde le equipo revisa la evolución de sprint. Cada uno expone la tarea en la que esta trabajando, en la que va a trabajar y si se ha encontrado alguna limitación. Cada miembro actualiza la pila de sprint con las tareas terminadas o el tiempo pendiente de sus tareas
+
 **Entrada**
 
 * Pila de sprint y grafico de avance (Burn-down) actualizado con la información de la reunión anterior
 * Información de las tareas realizadas por los miembros de equipo
+
 **Resultados**
 
 * Pila del sprint y grafico de avance (Burn-Down) actualizado
