@@ -5,6 +5,26 @@ La gestión y evolución de un proyecto con Scrum se determina en tres reuniones
 * Planificación del sprint:
 * Seguimiento del sprint.
 * Revisión del sprint.
+### Planificación del sprint
+Es una reunión de 4h y se decide qué elementos de la pila de productos se van a desarrollar. También se desglosan esos productos para determinar las tareas necesarias, asignarle una personas y estimar el tiempo de cada una.
+Duración máxima de la planificación del sprint es de 1 día.
+**Precondiciones**
+* Se determinan los recursos disponibles para desarrollar el sprint.
+* La pila de productos ya viene ordenada con las prioridades del cliente. Es preferible que el propietario del producto haya trabajado con el equipo.
+* El equipo posee los conocimientos necesarios para realizar estimaciones basadas en juicio de expertos.
+**Entradas**
+* Pila del producto
+* Productos desarrollados
+* Información del entorno
+**Resultados**
+* Pila del sprint
+* Plan del sprint (duración y fechas de reuniones)
+* Objetivo del sprint
+**Funciones de rol del scrum manager**
+* Pizarra de trabajo:
+** En el área superior se coloca la capacidad real del sprint y al final una nota con los objetivos
+** Una franja para ordenar los elementos de la pila de productos de mayor a menor prioridad
+** Una franja paralela para descomponer los elementos de la pila de productos en tareas de la pila de sprint
 
 # Glosario de términos 
 **Planificación del sprint:** En esta reunión se toman como base las prioridades y necesidades de negocio del cliente, y se determina cuáles y cómo van a ser las funcionalidades que incorporará el producto tras el siguiente sprint.
