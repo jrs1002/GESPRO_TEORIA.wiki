@@ -1,4 +1,10 @@
 # Resumen
+##Scrum: Las reuniones
+###Introducción
+La gestión y evolución de un proyecto con Scrum se determina en tres reuniones:
+* Planificación del sprint:
+* Seguimiento del sprint.
+* Revisión del sprint.
 
 # Glosario de términos 
 **Planificación del sprint:** En esta reunión se toman como base las prioridades y necesidades de negocio del cliente, y se determina cuáles y cómo van a ser las funcionalidades que incorporará el producto tras el siguiente sprint.
