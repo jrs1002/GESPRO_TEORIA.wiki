@@ -79,5 +79,5 @@ Reunión que se realiza al final del sprint dura 4h, el equipo presenta al propi
 
 
 # Diagrama conceptual
-
+![](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/scrum_lasreuniones.png)
 # Preguntas de comprensión
