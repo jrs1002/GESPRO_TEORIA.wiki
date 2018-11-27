@@ -26,4 +26,5 @@ Natural: los participantes pueden estimar el esfuerzo con la cifra exacta que cr
 Fibonacci: las estimaciones solo se pueden realizar empleando números de la sucesión de Fibonacci.
 En cada caso, el juego de cartas empleado tiene la numeración apropiada.
 # Diagrama:
+![Diagrama 100-105](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/Diagrama%20100-105.png)
 # Cuestiones:
