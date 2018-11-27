@@ -82,36 +82,44 @@ Reunión que se realiza al final del sprint dura 4h, el equipo presenta al propi
 ![](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/scrum_lasreuniones.png)
 # Preguntas de comprensión
 
-¿Qué se toma como base en una reunión de planificación del sprint?
+**¿Qué se toma como base en una reunión de planificación del sprint?**
+
 En una reunión se toman como base las prioridades y necesidades de negocio con el cliente.
 
-¿De cuantas partes consta una reunión de planificación del sprint?
-Una reunión de planificación del sprint tiene dos partes: 
-1.	dura de una a cuatro horas, se decide qué elementos de la pila del producto se van a desarrollar.
-2.	se desglosan para determinar las tareas necesarias, estimar el esfuerzo para cada una, y asignarlas a las personas del equipo.
+**¿De cuantas partes consta una reunión de planificación del sprint?**
 
-¿Qué formato hay que usar en una reunión de seguimiento del sprint?
+Una reunión de planificación del sprint tiene dos partes:
+1. dura de una a cuatro horas, se decide qué elementos de la pila del producto se van a desarrollar.
+2. se desglosan para determinar las tareas necesarias, estimar el esfuerzo para cada una, y asignarlas a las personas del equipo.
+
+**¿Qué formato hay que usar en una reunión de seguimiento del sprint?**
+
 Hay que realizarla de pie y usar un formato de pila de tareas en una pizarra, junto con el gráfico de avance del sprint, así todo el equipo pueda ver y anotar. En la reunión está presente todo el equipo, y pueden asistir también otras personas relacionadas con el proyecto o la organización pero éstas no intervienen.
 
-¿Qué tiene que exponer cada miembro del equipo en la reunión de seguimiento del sprint?
-•	Tarea en la que trabajó ayer.
-•	Tarea o tareas en las que trabajará hoy.
-•	Si va a necesitar algo especial o predice algún impedimento para realizar su trabajo. 
+**¿Qué tiene que exponer cada miembro del equipo en la reunión de seguimiento del sprint?**
 
-¿Qué se hace al final de la reunión de seguimiento del sprint?
-1.	El equipo refresca el gráfico de avance del sprint.
-2.	El Scrum empieza la gestión de necesidades e impedimentos identificados.
+* Tarea en la que trabajó ayer.
+* Tarea o tareas en las que trabajará hoy.
+* Si va a necesitar algo especial o predice algún impedimento para realizar su trabajo. 
 
-¿Qué se hace en una reunión de revisión del sprint?
+**¿Qué se hace al final de la reunión de seguimiento del sprint?**
+
+1. El equipo refresca el gráfico de avance del sprint.
+2. El Scrum empieza la gestión de necesidades e impedimentos identificados.
+
+**¿Qué se hace en una reunión de revisión del sprint?**
+
 El equipo presenta al propietario del producto, clientes, usuarios, gestores… el incremento construido en el sprint.
 
-¿Cuáles son los objetivos de una reunión de revisión del sprint?
+**¿Cuáles son los objetivos de una reunión de revisión del sprint?**
+
 1.	El dueño obtiene información objetiva del avance. Esta reunión marca a intervalos regulares, el ritmo de construcción del sistema y la trayectoria que va tomando la visión del producto.
 2.	El dieñp, y el equipo en general obtienen feedback clave para evolucionar y dar más valor a la pila del producto.
 3.	Otros ingenieros y programadores de la empresa también pueden asistir para conocer cómo trabaja la tecnología empleada.
 4.	El Scrum Manager obtiene retroinformación sobre buenas prácticas y problemas durante el sprint, necesaria para las prácticas de ingeniería de procesos y mejora continua de la implementación Scrum Management.
 
-¿Cuál es el formato de una reunión de revisión del sprint?
+**¿Cuál es el formato de una reunión de revisión del sprint?**
+
 Es una reunión informal. El objetivo es ver el incremento y trabajar en el entorno del cliente.. El equipo no puede invertir más de una hora en preparar la reunión, y lo que se muestra es el resultado final: terminado, probado y operando en el entorno del cliente.
 Protocolo recomendado:
 •	El equipo expone el objetivo del sprint, la lista de funcionalidades que se incluían y las que se han desarrollado.
