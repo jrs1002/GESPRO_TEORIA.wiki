@@ -122,7 +122,11 @@ El equipo presenta al propietario del producto, clientes, usuarios, gestores… 
 
 Es una reunión informal. El objetivo es ver el incremento y trabajar en el entorno del cliente.. El equipo no puede invertir más de una hora en preparar la reunión, y lo que se muestra es el resultado final: terminado, probado y operando en el entorno del cliente.
 Protocolo recomendado:
+
 •	El equipo expone el objetivo del sprint, la lista de funcionalidades que se incluían y las que se han desarrollado.
+
 •	El equipo hace una introducción general del sprint y demuestra el funcionamiento de las partes construidas.
+
 •	Se abre un turno de preguntas, esto genera información muy valiosa para que el propietario del producto, y el equipo en general, mejora el valor de la visión del producto.
+
 •	El Scrum Manager, de acuerdo con las agendas del propietario del producto y el equipo cierra la fecha para la reunión de preparación del siguiente sprint. 
