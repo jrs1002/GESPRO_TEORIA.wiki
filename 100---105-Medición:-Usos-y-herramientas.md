@@ -29,14 +29,14 @@ En cada caso, el juego de cartas empleado tiene la numeración apropiada.
 ![Diagrama 100-105](https://github.com/jrs1002/GESPRO_TEORIA/blob/master/Diagrama%20100-105.png)
 # Cuestiones:
 
-### * ¿Qué es el gráfico de producto o burn-up? 
+### ¿Qué es el gráfico de producto o burn-up? 
 Es una herramienta ágil que muestra de forma gráfica el plan general de desarrollo del producto. Según la velocidad del equipo y las estimaciones de trabajo previstas en la pila del producto, representa las fechas o sprints en los que previsiblemente se irán terminando las diferentes versiones. 
 
-### * ¿Qué es el gráfico de avance o burn down ? 
+### ¿Qué es el gráfico de avance o burn down ? 
 Es una herramienta ágil que muestra de forma gráfica el ritmo de trabajo (normalmente de un sprint).  
 En el eje vertical de un diagrama cartesiano representa el trabajo pendiente a lo largo del tiempo del sprint (eje horizontal).  
 
-### * ¿Qué es la estimación de póquer? 
+### ¿Qué es la estimación de póquer? 
 Es una práctica ágil que sirve para disminuir las dificultades habituales en las reuniones de trabajo, en ella los participantes emplean un juego de cartas para establecer el esfuerzo que se estima para cada tarea. 
 Tiene dos variantes: 
  * Natural: los participantes pueden estimar el esfuerzo con la cifra exacta que crean más conveniente.  
