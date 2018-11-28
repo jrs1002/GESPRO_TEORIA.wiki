@@ -41,5 +41,5 @@ En el eje vertical de un diagrama cartesiano representa el trabajo pendiente a l
 ### #¿Qué es la estimación de póquer? 
 Es una práctica ágil que sirve para disminuir las dificultades habituales en las reuniones de trabajo, en ella los participantes emplean un juego de cartas para establecer el esfuerzo que se estima para cada tarea. 
 Tiene dos variantes: 
- # Natural: los participantes pueden estimar el esfuerzo con la cifra exacta que crean más conveniente.  
+ #Natural: los participantes pueden estimar el esfuerzo con la cifra exacta que crean más conveniente.  
  #Fibonacci: las estimaciones solo se pueden realizar empleando números de la sucesión de Fibonacci. 
