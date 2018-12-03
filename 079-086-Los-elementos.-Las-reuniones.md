@@ -86,7 +86,7 @@ Reunión que se realiza al final del sprint dura 4h, el equipo presenta al propi
 
 En una reunión se toman como base las prioridades y necesidades de negocio con el cliente.
 
-**¿De cuantas partes consta una reunión de planificación del sprint?**
+**¿De cuántas partes consta una reunión de planificación del sprint?**
 
 Una reunión de planificación del sprint tiene dos partes:
 1. dura de una a cuatro horas, se decide qué elementos de la pila del producto se van a desarrollar.
@@ -114,7 +114,7 @@ El equipo presenta al propietario del producto, clientes, usuarios, gestores… 
 **¿Cuáles son los objetivos de una reunión de revisión del sprint?**
 
 1.	El dueño obtiene información objetiva del avance. Esta reunión marca a intervalos regulares, el ritmo de construcción del sistema y la trayectoria que va tomando la visión del producto.
-2.	El dieñp, y el equipo en general obtienen feedback clave para evolucionar y dar más valor a la pila del producto.
+2.	El diseño, y el equipo en general obtienen feedback clave para evolucionar y dar más valor a la pila del producto.
 3.	Otros ingenieros y programadores de la empresa también pueden asistir para conocer cómo trabaja la tecnología empleada.
 4.	El Scrum Manager obtiene retroinformación sobre buenas prácticas y problemas durante el sprint, necesaria para las prácticas de ingeniería de procesos y mejora continua de la implementación Scrum Management.
 
