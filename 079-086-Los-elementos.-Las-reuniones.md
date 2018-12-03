@@ -2,7 +2,7 @@
 ## Scrum: Las reuniones
 ### Introducción
 La gestión y evolución de un proyecto con Scrum se determina en tres reuniones:
-* Planificación del sprin.
+* Planificación del sprint.
 * Seguimiento del sprint.
 * Revisión del sprint.
 ### Planificación del sprint
@@ -31,16 +31,16 @@ Duración máxima de la planificación del sprint es de 1 día.
 
 3. Una franja paralela para descomponer los elementos de la pila de productos en tareas de la pila de sprint
 ### Seguimiento del sprint
-Es una reunión diaria breve de 15 min donde le equipo revisa la evolución de sprint. Cada uno expone la tarea en la que esta trabajando, en la que va a trabajar y si se ha encontrado alguna limitación. Cada miembro actualiza la pila de sprint con las tareas terminadas o el tiempo pendiente de sus tareas
+Es una reunión diaria breve de 15 min donde el equipo revisa la evolución de sprint. Cada uno expone la tarea en la que está trabajando, en la que va a trabajar y si se ha encontrado alguna limitación. Cada miembro actualiza la pila de sprint con las tareas terminadas o el tiempo pendiente de sus tareas
 
 **Entrada**
 
-* Pila de sprint y grafico de avance (Burn-down) actualizado con la información de la reunión anterior
+* Pila de sprint y gráfico de avance (Burn-down) actualizado con la información de la reunión anterior
 * Información de las tareas realizadas por los miembros de equipo
 
 **Resultados**
 
-* Pila del sprint y grafico de avance (Burn-Down) actualizado
+* Pila del sprint y gráfico de avance (Burn-Down) actualizado
 
 ### Revisión del sprint
 Reunión que se realiza al final del sprint dura 4h, el equipo presenta al propietario del producto el incremento construido en el sprint
@@ -59,7 +59,7 @@ Reunión que se realiza al final del sprint dura 4h, el equipo presenta al propi
 * Se indica cuando será la próxima reunión de siguiente sprint
 
 **Retrospectiva**
-* Reunión retrospectiva se centra en cómo se está construyendo el producto para analizar los problemas y realizar mejoras agiles
+* Reunión retrospectiva se centra en cómo se está construyendo el producto para analizar los problemas y realizar mejoras ágiles
 # Glosario de términos 
 **Planificación del sprint:** En esta reunión se toman como base las prioridades y necesidades de negocio del cliente, y se determina cuáles y cómo van a ser las funcionalidades que incorporará el producto tras el siguiente sprint.
 
